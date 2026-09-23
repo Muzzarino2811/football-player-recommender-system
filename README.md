@@ -45,7 +45,7 @@ The system also provides supporting information such as **Position Familiarity**
 ### Scouting Score Formula
 
 ```
-Scouting Score = (0.80 × SML + 0.20 × SFit) × 100
+Scouting Score = (0.65 × SML + 0.35 × SFit) × 100
 ```
 
 - **SML** — Normalized predicted rating from Model A
